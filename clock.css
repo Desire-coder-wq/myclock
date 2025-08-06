@@ -1,0 +1,95 @@
+CSS 
+
+
+
+
+body{
+  display: flex;
+  justify-content: center ;
+  align-items: center ;
+  height: 100vh;
+  margin: 0;
+  background: black;
+  
+}
+.clock{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 10px solid burlywood;
+  position: relative;
+  background-image: url();
+  margin: auto;
+  box-shadow: lightblue;
+}
+.number{
+ position: absolute;
+  color: whitesmoke;
+  font-size: 20px;
+  font-weight: bold;
+   font-weight: bold;
+  transform: rotate(calc(var(--i) * 30deg)) translatey(-130px) rotate(calc(var(--i) * -30deg));
+  text-align: center;
+  
+  left: 50%;
+  top: 50%;
+  }
+  
+
+.hand{
+  position: absolute;
+  bottom: 50%;
+transform-origin: bottom center;
+   left: 50%;
+}
+.hour{
+  width: 3px;
+  height: 60px;
+  background-color: lightblue;
+  transform: rotate(500deg);
+  animation: rotatehour 43200s linear;
+  /* fixed position */
+}
+.minutes
+{
+  width: 3px;
+  height: 100px;
+  background-color: lightblue;
+  transform: rotate(180deg);
+  animation: rotateminutes 360s linear;
+}
+.second
+{
+  width: 2px;
+  height: 100px;
+  background-color: darkred;
+  transform: rotate(300deg);
+  animation: rotatesecond 60s linear;
+  
+}
+.center{
+  width: 14px;
+  height: 14px;
+  background-color: lightblue;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  position: absolute;
+  Top: 50%;
+  left: 50%;
+
+}
+
+
+
+@keyframes rotatehour {
+  from{ transform: translateX (-50%)
+  rotate(0deg); }
+  to{transform: translateX(-50%)
+  rotate(360deg);}
+}
+@keyframes rotatesecond {
+  from{transform: translateX(-50%)
+    rotate(0deg);}
+    to{transform: translateX(-50%)
+      rotate(360deg)}
+    }
